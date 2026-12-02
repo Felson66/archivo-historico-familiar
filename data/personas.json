@@ -10062,9 +10062,9 @@
     "fecha_defuncion": "16/06/2023",
     "lugar_defuncion": "Irun",
     "profesion": "",
-    "estado": "pendiente",
-    "notas": "",
-    "datos_resumen": "",
+    "estado": "documentado",
+    "notas": "Galo Mujika Berridi (1932–2023) fue un vecino de Irún (Gipuzkoa) conocido por su participación como informante en el proyecto de patrimonio oral Euskal Herriko Ahotsak, donde dejó testimonio en euskera sobre la vida tradicional en los caseríos de la zona del Bidasoa.\n\nDatos biográficos y trayectoria\n\n• Origen y familia. Nació en 1932 en el caserío Oiarzabaleko Borda, en el barrio irunés de Bidasoa, en el seno de una familia de ocho hermanos (con padre de Irún y madre originaria del caserío Zigarro de Hondarribia). Estuvo casado con M.ª Juncal Iturrioz Casal.\n• Educación y oficio. Cursó sus primeros estudios en la escuela de Beraun y posteriormente en Endarlatza. Tras dedicarse en su juventud a las labores del caserío, en 1965 entró a trabajar en el matadero Montero.\n• Fallecimiento. Falleció el 16 de junio de 2023 en Irún, a los 90 años de edad, según consta en las esquelas publicadas en El Diario Vasco y Noticias de Gipuzkoa (donde figura con la grafía castellana Múgica).\n\nLegado en el archivo oral\n\nEn su ficha biográfica y grabaciones conservadas en Ahotsak.eus (referencia IRN-024), recoge recuerdos sobre la posguerra, la economía rural, las costumbres locales y el habla tradicional de Irún.",
+    "datos_resumen": "Galo Mujika Berridi (1932–2023) fue un vecino de Irún (Gipuzkoa) conocido por su participación como informante en el proyecto de patrimonio oral Euskal Herriko Ahotsak, donde dejó testimonio en euskera sobre la vida tradicional en los caseríos de la zona del Bidasoa.\n\nDatos biográficos y trayectoria\n\n• Origen y familia. Nació en 1932 en el caserío Oiarzabaleko Borda, en el barrio irunés de Bidasoa, en el seno de una familia de ocho hermanos (con padre de Irún y madre originaria del caserío Zigarro de Hondarribia). Estuvo casado con M.ª Juncal Iturrioz Casal.\n• Educación y oficio. Cursó sus primeros estudios en la escuela de Beraun y posteriormente en Endarlatza. Tras dedicarse en su juventud a las labores del caserío, en 1965 entró a trabajar en el matadero Montero.\n• Fallecimiento. Falleció el 16 de junio de 2023 en Irún, a los 90 años de edad, según consta en las esquelas publicadas en El Diario Vasco y Noticias de Gipuzkoa (donde figura con la grafía castellana Múgica).\n\nLegado en el archivo oral\n\nEn su ficha biográfica y grabaciones conservadas en Ahotsak.eus (referencia IRN-024), recoge recuerdos sobre la posguerra, la economía rural, las costumbres locales y el habla tradicional de Irún.",
     "visible": true,
     "conyuges": [
       "P00057"
@@ -10077,6 +10077,18 @@
         "titulo": "Galo Mugica Berridi",
         "fecha": "",
         "lugar": "Irun",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P00058"
+        ]
+      },
+      {
+        "id": "F000365",
+        "src": "assets/fotos/P00058/galo-mujika.png",
+        "titulo": "Galo Mujika",
+        "fecha": "",
+        "lugar": "",
         "descripcion": "",
         "etiquetas": [],
         "personas": [
@@ -10105,7 +10117,7 @@
     "ultima_modificacion": "2026-08-05T13:26:04.940Z",
     "padre": "P00056",
     "madre": "",
-    "fotografia_principal": "assets/fotos/P00058/galo-mugica-berridi.jpg",
+    "fotografia_principal": "assets/fotos/P00058/galo-mujika.png",
     "fotoPosicion": "50% 71%"
   },
   {
