@@ -10057,7 +10057,7 @@
     "nombre_conocido": "",
     "sexo": "hombre",
     "situacion_vital": "fallecido",
-    "fecha_nacimiento": "",
+    "fecha_nacimiento": "1932",
     "lugar_nacimiento": "Irun",
     "fecha_defuncion": "16/06/2023",
     "lugar_defuncion": "Irun",
@@ -10069,7 +10069,12 @@
     "conyuges": [
       "P00057"
     ],
-    "hechos": [],
+    "hechos": [
+      {
+        "tipo": "documentado",
+        "texto": "https://ahotsak.eus/proiektuak/euskal-herriko-ahotsak/?page=68"
+      }
+    ],
     "fotografias": [
       {
         "id": "F000060",
