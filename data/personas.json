@@ -185,20 +185,11 @@
       "P0036",
       "P0037"
     ],
-    "estado": "hipótesis",
+    "estado": "pendiente",
     "conyuges": [
       "P0001"
     ],
-    "hechos": [
-      {
-        "tipo": "hipotesis",
-        "texto": "El apellido Martín es una lectura probable."
-      },
-      {
-        "tipo": "hipotesis",
-        "texto": "Puede estar relacionado con el recuerdo familiar «San Martín»."
-      }
-    ],
+    "hechos": [],
     "nombre": "Josefa Martín Calles",
     "id_legacy": "p2",
     "id": "P0002",
@@ -303,7 +294,7 @@
     "lugares": [],
     "notas": "",
     "fecha_nacimiento": "",
-    "lugar_nacimiento": "",
+    "lugar_nacimiento": "Riego del Camino",
     "fecha_defuncion": "",
     "lugar_defuncion": "",
     "profesion": "",
