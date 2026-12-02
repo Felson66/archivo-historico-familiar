@@ -14368,6 +14368,22 @@
         "paginas": [
           "assets/documentos/P00164/d000095-paginas/pagina-001.webp"
         ]
+      },
+      {
+        "id": "D000097",
+        "src": "assets/documentos/P00164/tenemosplan-25883552m.pdf",
+        "nombre_archivo": "tenemosplan-25883552m.pdf",
+        "formato": "application/pdf",
+        "titulo": "TenemosPlan 25883552m",
+        "fecha": "",
+        "descripcion": "Entradas Presentación Autobiografía de Javier San Martin Shaf\nEl libro incluye un capítulo sobre Robert",
+        "personas": [
+          "P00164"
+        ],
+        "paginas": [
+          "assets/documentos/P00164/d000097-paginas/pagina-001.webp",
+          "assets/documentos/P00164/d000097-paginas/pagina-002.webp"
+        ]
       }
     ],
     "fecha_creacion": "2026-10-14T07:36:55.334Z",
