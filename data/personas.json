@@ -622,7 +622,7 @@
     "fotoPosicion": "50% 25%"
   },
   {
-    "datos_resumen": "",
+    "datos_resumen": "Caserío Oyarzabaleko: \nhttps://b5m.gipuzkoa.eus/map/es?mode=2d&tool=orthocultor&zoom=18&center=-1.74876%2C43.29858&map=topo-latest",
     "lugar_descanso": null,
     "hijos": [
       "P0007"
@@ -793,7 +793,7 @@
     ],
     "cronologia": [],
     "lugares": [],
-    "notas": "",
+    "notas": "Caserío Oyarzabaleko: \nhttps://b5m.gipuzkoa.eus/map/es?mode=2d&tool=orthocultor&zoom=18&center=-1.74876%2C43.29858&map=topo-latest",
     "fecha_nacimiento": "02/04/1898",
     "lugar_nacimiento": "Irún",
     "fecha_defuncion": "10/07/1990",
@@ -9730,8 +9730,8 @@
         "descripcion": "Micaela, Robert, su tía María y su primo Joan contemplando las ocas de la catedral de Barcelona",
         "etiquetas": [],
         "personas": [
-          "P00164",
-          "P0051"
+          "P0051",
+          "P00164"
         ]
       },
       {
@@ -9743,8 +9743,8 @@
         "descripcion": "",
         "etiquetas": [],
         "personas": [
-          "P00164",
-          "P0051"
+          "P0051",
+          "P00164"
         ]
       }
     ],
@@ -14395,8 +14395,8 @@
         "descripcion": "Micaela, Robert, su tía María y su primo Joan contemplando las ocas de la catedral de Barcelona",
         "etiquetas": [],
         "personas": [
-          "P00164",
-          "P0051"
+          "P0051",
+          "P00164"
         ]
       },
       {
@@ -14408,8 +14408,8 @@
         "descripcion": "",
         "etiquetas": [],
         "personas": [
-          "P00164",
-          "P0051"
+          "P0051",
+          "P00164"
         ]
       }
     ],
