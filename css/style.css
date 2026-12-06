@@ -1903,3 +1903,18 @@ body.document-viewer-open{overflow:hidden}
   overflow-wrap:anywhere;
   max-height:calc(1.35em * 3);
 }
+
+/* Enlaces externos en biografías, hechos, cronologías y notas de Raíces. */
+#drawerContent .raices-text-link{
+  color:#17665b;
+  text-decoration:underline;
+  text-decoration-thickness:1.5px;
+  text-underline-offset:3px;
+  overflow-wrap:anywhere;
+  word-break:break-word;
+  cursor:pointer;
+  -webkit-tap-highlight-color:rgba(23,102,91,.18);
+}
+#drawerContent .raices-text-link:hover{color:#10483f;text-decoration-thickness:2px}
+#drawerContent .raices-text-link:focus-visible{outline:2px solid #17665b;outline-offset:3px;border-radius:2px}
+#drawerContent .raices-linked-text{white-space:pre-line;overflow-wrap:anywhere}

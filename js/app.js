@@ -16,6 +16,56 @@ const $ = id => document.getElementById(id);
 const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({
   "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
 }[char]));
+/* Raíces: hipervínculos seguros en textos históricos.
+ * - URL completas (https:// o http://): automáticas.
+ * - Enlace con texto: [Ver documental](https://ejemplo.com).
+ * Nunca se interpreta HTML procedente de personas.json.
+ */
+function externalLink(url,label){
+  try{
+    const parsed=new URL(url);
+    if(!["https:","http:"].includes(parsed.protocol)||!parsed.hostname)return null;
+    return `<a class="raices-text-link" href="${esc(parsed.href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`;
+  }catch(_){return null;}
+}
+function trimLinkPunctuation(value){
+  let end=value.length;
+  while(end){
+    const c=value[end-1];
+    if(/[.,;:!?\]}]/.test(c)){end--;continue;}
+    if(c===")"){
+      const part=value.slice(0,end);
+      if((part.match(/\)/g)||[]).length>(part.match(/\(/g)||[]).length){end--;continue;}
+    }
+    break;
+  }
+  return [value.slice(0,end),value.slice(end)];
+}
+function linkifyBareUrls(value){
+  const text=String(value??"");
+  const urlRegex=/https?:\/\/[^\s<>"'`]+/gi;
+  let result="",cursor=0,match;
+  while((match=urlRegex.exec(text))!==null){
+    result+=esc(text.slice(cursor,match.index));
+    const [url,suffix]=trimLinkPunctuation(match[0]);
+    result+=(externalLink(url,url)||esc(url))+esc(suffix);
+    cursor=match.index+match[0].length;
+  }
+  return result+esc(text.slice(cursor));
+}
+function linkifyText(value){
+  const text=String(value??"");
+  // El formato con texto visible se interpreta primero, para no duplicar enlaces.
+  const labelRegex=/\[([^\]\r\n]+)\]\((https?:\/\/[^\s)<>]+)\)/gi;
+  let result="",cursor=0,match;
+  while((match=labelRegex.exec(text))!==null){
+    result+=linkifyBareUrls(text.slice(cursor,match.index));
+    result+=externalLink(match[2],match[1])||esc(match[0]);
+    cursor=match.index+match[0].length;
+  }
+  return result+linkifyBareUrls(text.slice(cursor));
+}
+
 const initials = name => name.split(/\s+/).filter(Boolean).slice(0,2).map(x => x[0]).join("").toUpperCase();
 
 
@@ -609,7 +659,7 @@ function renderFacts(person){
   if(!facts.length) return `<div class="placeholder">Biografía en elaboración.</div>`;
   return facts.map(item => `<div class="fact">
     <span class="badge">${esc(stateLabel(item.tipo))}</span>
-    <div style="margin-top:8px">${esc(item.texto)}</div>
+    <div class="raices-linked-text" style="margin-top:8px">${linkifyText(item.texto)}</div>
   </div>`).join("");
 }
 
@@ -873,13 +923,13 @@ function renderTimeline(person){
 
   return `<div class="mini-timeline">${entries.map(entry => {
     if(typeof entry === "string"){
-      return `<div class="timeline-item"><div>${esc(entry)}</div></div>`;
+      return `<div class="timeline-item"><div class="raices-linked-text">${linkifyText(entry)}</div></div>`;
     }
     const date = entry.fecha || entry.anio || entry.año || entry.periodo || "";
     const text = entry.texto || entry.descripcion || entry.titulo || entry.hecho || "";
     return `<div class="timeline-item">
       ${date ? `<div class="timeline-year">${esc(date)}</div>` : ""}
-      ${text ? `<div>${esc(text)}</div>` : ""}
+      ${text ? `<div class="raices-linked-text">${linkifyText(text)}</div>` : ""}
     </div>`;
   }).join("")}</div>`;
 }
@@ -999,7 +1049,7 @@ function renderPersonNotes(person){
   }
 
   return notes
-    .map(note=>`<div class="fact">${esc(note)}</div>`)
+    .map(note=>`<div class="fact raices-linked-text">${linkifyText(note)}</div>`)
     .join("");
 }
 
@@ -1043,7 +1093,7 @@ function openPerson(id){
           <div class="raices-album-chapter"><span>CAPÍTULO 04</span><h3>Otros testimonios</h3></div>
           <section class="raices-album-archive">
             <div><h4>Cronología</h4>${renderTimeline(person)}</div>
-            <div><h4>Lugares</h4>${(person.lugares || []).length ? `<div class="relation-list">${person.lugares.map(lugar=>`<div class="relation-button">${esc(lugar.nombre||lugar)}</div>`).join("")}</div>` : `<div class="placeholder">Lugares pendientes de organizar.</div>`}</div>
+            <div><h4>Lugares</h4>${(person.lugares || []).length ? `<div class="relation-list">${person.lugares.map(lugar=>`<div class="relation-button">${linkifyText(lugar.nombre||lugar)}</div>`).join("")}</div>` : `<div class="placeholder">Lugares pendientes de organizar.</div>`}</div>
             <div><h4>Observaciones</h4>${renderPersonNotes(person)}</div>
           </section>
           <footer class="raices-album-footer">RAÍCES · MEMORIA FAMILIAR</footer>
@@ -1092,7 +1142,7 @@ function openPerson(id){
         <section class="profile-section">
           <h3>Lugares</h3>
           ${(person.lugares || []).length
-            ? `<div class="relation-list">${person.lugares.map(lugar => `<div class="relation-button">${esc(lugar.nombre || lugar)}</div>`).join("")}</div>`
+            ? `<div class="relation-list">${person.lugares.map(lugar => `<div class="relation-button">${linkifyText(lugar.nombre || lugar)}</div>`).join("")}</div>`
             : `<div class="placeholder">Lugares pendientes de organizar.</div>`}
         </section>
 
