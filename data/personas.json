@@ -715,6 +715,21 @@
           "P0012",
           "P0013"
         ]
+      },
+      {
+        "id": "F000372",
+        "src": "assets/fotos/P0010/boda-salida-iglesia.jpeg",
+        "titulo": "Boda Salida Iglesia",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0007",
+          "P0006"
+        ]
       }
     ],
     "documentos": [
@@ -1173,7 +1188,68 @@
         "descripcion": "",
         "etiquetas": [],
         "personas": [
+          "P0007",
+          "P0010"
+        ]
+      },
+      {
+        "id": "F000371",
+        "src": "assets/fotos/P0010/boda-coche.jpeg",
+        "titulo": "Boda Coche",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
           "P0010",
+          "P0007"
+        ]
+      },
+      {
+        "id": "F000372",
+        "src": "assets/fotos/P0010/boda-salida-iglesia.jpeg",
+        "titulo": "Boda Salida Iglesia",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0007",
+          "P0006"
+        ]
+      },
+      {
+        "id": "F000373",
+        "src": "assets/fotos/P0010/invitacion-boda.jpeg",
+        "titulo": "Invitacion Boda",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0007"
+        ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
           "P0007"
         ]
       }
@@ -1439,6 +1515,35 @@
           "P0009",
           "P0010",
           "P0011"
+        ]
+      },
+      {
+        "id": "F000370",
+        "src": "assets/fotos/P0010/boda-banquete.jpeg",
+        "titulo": "Boda Banquete",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0009"
+        ]
+      },
+      {
+        "id": "F000372",
+        "src": "assets/fotos/P0010/boda-salida-iglesia.jpeg",
+        "titulo": "Boda Salida Iglesia",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0007",
+          "P0006"
         ]
       }
     ],
@@ -1831,6 +1936,20 @@
         "personas": [
           "P0009",
           "P0016"
+        ]
+      },
+      {
+        "id": "F000370",
+        "src": "assets/fotos/P0010/boda-banquete.jpeg",
+        "titulo": "Boda Banquete",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0009"
         ]
       }
     ],
@@ -2472,7 +2591,82 @@
         "descripcion": "",
         "etiquetas": [],
         "personas": [
+          "P0007",
+          "P0010"
+        ]
+      },
+      {
+        "id": "F000370",
+        "src": "assets/fotos/P0010/boda-banquete.jpeg",
+        "titulo": "Boda Banquete",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
           "P0010",
+          "P0008",
+          "P0009"
+        ]
+      },
+      {
+        "id": "F000371",
+        "src": "assets/fotos/P0010/boda-coche.jpeg",
+        "titulo": "Boda Coche",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0007"
+        ]
+      },
+      {
+        "id": "F000372",
+        "src": "assets/fotos/P0010/boda-salida-iglesia.jpeg",
+        "titulo": "Boda Salida Iglesia",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0008",
+          "P0007",
+          "P0006"
+        ]
+      },
+      {
+        "id": "F000373",
+        "src": "assets/fotos/P0010/invitacion-boda.jpeg",
+        "titulo": "Invitacion Boda",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0007"
+        ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
           "P0007"
         ]
       }
@@ -6995,6 +7189,26 @@
         "personas": [
           "P0018"
         ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
+        ]
       }
     ],
     "documentos": [],
@@ -7242,6 +7456,26 @@
         "personas": [
           "P0020"
         ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
+        ]
       }
     ],
     "documentos": [],
@@ -7293,6 +7527,26 @@
         "personas": [
           "P0020",
           "P0021"
+        ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
         ]
       }
     ],
@@ -7690,6 +7944,26 @@
           "P0025",
           "P0026"
         ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
+        ]
       }
     ],
     "documentos": [],
@@ -7810,6 +8084,26 @@
           "P0015",
           "P0025",
           "P0026"
+        ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
         ]
       }
     ],
@@ -8407,6 +8701,26 @@
           "P0030",
           "P0016"
         ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
+        ]
       }
     ],
     "documentos": [],
@@ -8588,6 +8902,26 @@
         "etiquetas": [],
         "personas": [
           "P0031"
+        ]
+      },
+      {
+        "id": "F000374",
+        "src": "assets/fotos/P0010/bodas-de-oro-nietos.jpeg",
+        "titulo": "Bodas de Oro Nietos",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0021",
+          "P0020",
+          "P0025",
+          "P0026",
+          "P0030",
+          "P0031",
+          "P0018",
+          "P0007"
         ]
       }
     ],
