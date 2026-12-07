@@ -1163,6 +1163,19 @@
           "P0007",
           "P0016"
         ]
+      },
+      {
+        "id": "F000369",
+        "src": "assets/fotos/P0010/comida-manuel-mercedes.png",
+        "titulo": "Banquete Manuel Mercedes",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0007"
+        ]
       }
     ],
     "documentos": [
@@ -2448,6 +2461,19 @@
         "personas": [
           "P0010",
           "P0011"
+        ]
+      },
+      {
+        "id": "F000369",
+        "src": "assets/fotos/P0010/comida-manuel-mercedes.png",
+        "titulo": "Banquete Manuel Mercedes",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "",
+        "etiquetas": [],
+        "personas": [
+          "P0010",
+          "P0007"
         ]
       }
     ],
