@@ -17233,7 +17233,7 @@
   },
   {
     "id": "P00239",
-    "nombre": "Paulette HERZOG DREVÉS",
+    "nombre": "Paulette HERZOG DREIER",
     "nombre_conocido": "",
     "sexo": "mujer",
     "situacion_vital": "fallecido",
@@ -17255,12 +17255,27 @@
         "texto": "Matrimonio 1930\ncon Jose Maria MUGICA OTEIZA\nDonostia-San Sebastian, Gipuzkoa, Euskadi"
       }
     ],
-    "fotografias": [],
+    "fotografias": [
+      {
+        "id": "F000375",
+        "src": "assets/fotos/P00239/paulette-herzog.jpg",
+        "titulo": "Paulette Herzog",
+        "fecha": "",
+        "lugar": "",
+        "descripcion": "Paulette Herzog Dreier, Propietaria de la \"Peletería Willy\" que se encontraba situada en los soportales de la Plaza de Guipúzcoa",
+        "etiquetas": [],
+        "personas": [
+          "P00239"
+        ]
+      }
+    ],
     "documentos": [],
     "fecha_creacion": "2026-11-06T10:34:20.262Z",
     "ultima_modificacion": "2026-11-06T10:34:20.262Z",
     "padre": "",
-    "madre": ""
+    "madre": "",
+    "fotografia_principal": "assets/fotos/P00239/paulette-herzog.jpg",
+    "fotoPosicion": "50% 50%"
   },
   {
     "id": "P00240",
